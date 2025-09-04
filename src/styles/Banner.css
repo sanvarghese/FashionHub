@@ -1,0 +1,65 @@
+.headphone-offer {
+    border: 2px solid #4A90E2;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #F0EAFB 0%, #E6DEE9 100%);
+    padding: 20px 40px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-sizing: border-box;
+}
+
+.headphone-offer-text {
+    flex: 1;
+}
+
+.headphone-offer-title {
+    color: #344563;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.headphone-offer-button {
+    background-color: #465A8F;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.headphone-offer-image {
+    flex-shrink: 0;
+    margin-left: 30px;
+}
+
+.headphone-offer-image img {
+    width: 200px;
+    border-radius: 30% 70% 68% 32% / 40% 47% 53% 60%;
+    object-fit: cover;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .headphone-offer {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .headphone-offer-image {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .headphone-offer-title {
+        font-size: 20px;
+    }
+}

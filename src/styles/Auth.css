@@ -1,0 +1,171 @@
+/* Auth.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Reset default margins and paddings */
+* {
+    box-sizing: border-box;
+}
+
+.auth-container {
+    display: flex;
+    height: 100vh;
+    font-family: 'Roboto', sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+/* Left side image */
+.auth-left {
+    flex: 1;
+    background-image: url('/public/assets/login-banner.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Right side form */
+.auth-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.auth-right form {
+    width: 100%;
+    max-width: 380px;
+}
+
+/* Heading */
+.auth-right h1 {
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+/* Subheading with subtle shadow */
+.auth-subtitle {
+    font-weight: 400;
+    font-size: 12px;
+    color: #999;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.auth-right label {
+    font-weight: 500;
+    font-size: 13px;
+    display: block;
+    margin-bottom: 8px;
+    color: #222;
+    text-align: start;
+}
+
+.auth-right input[type="email"],
+.auth-right input[type="password"],
+.auth-right input[type="text"],
+.auth-right input[type="tel"],
+.auth-right input[type="date"] {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    outline-offset: 0;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.auth-right input[type="email"]:focus,
+.auth-right input[type="password"]:focus,
+.auth-right input[type="text"]:focus,
+.auth-right input[type="tel"]:focus,
+.auth-right input[type="date"]:focus {
+    border-color: #444;
+}
+
+.forgot-password {
+    font-weight: 700;
+    font-size: 11px;
+    color: #222;
+    text-align: right;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    user-select: none;
+}
+
+/* Sign in button */
+.auth-btn {
+    background: #222222;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 14px 0;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 22px;
+    margin-top: 22px;
+    transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: #444444;
+}
+
+/* OR separator */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    font-size: 11px;
+    color: #bbb;
+    margin-bottom: 18px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+    margin: 0 12px;
+}
+
+/* Sign-up prompt */
+.auth-switch {
+    font-weight: 400;
+    font-size: 11px;
+    color: #bbb;
+    text-align: center;
+}
+
+.auth-switch span {
+    color: #222;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-bottom: 15px;
+    display: block;
+    font-weight: 500;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .auth-left {
+        display: none;
+    }
+
+    .auth-right {
+        padding: 30px 20px;
+    }
+}

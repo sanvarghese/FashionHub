@@ -1,0 +1,80 @@
+/* Profile.css */
+.profile-container {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.profile-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1f2937;
+}
+
+.profile-details {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.profile-field {
+    display: flex;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-field:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.profile-field label {
+    font-weight: 600;
+    min-width: 120px;
+    color: #374151;
+}
+
+.profile-field span {
+    color: #6b7280;
+}
+
+.logout-btn {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.logout-btn:hover {
+    background-color: #dc2626;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .profile-container {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .profile-details {
+        padding: 20px;
+    }
+
+    .profile-field {
+        flex-direction: column;
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+    }
+
+    .profile-field label {
+        margin-bottom: 5px;
+    }
+}
