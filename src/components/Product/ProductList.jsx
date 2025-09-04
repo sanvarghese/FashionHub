@@ -119,15 +119,17 @@ export default function ProductList() {
 
     return (
         <div className="product-page">
-            <div className="promo-banner">
-                <div className="banner-text">
+            <div className="promo-banner-container">
+                <div className="promo-banner">
                     <div className="promo-text">
                         Grab Upto 50% Off On Selected Headphone
                     </div>
                     <button>Buy Now</button>
-                </div>
-                <div className="banner-box">
-                    <img src="../assets/banner.png" alt="Promotional banner" />
+                    <img
+                        className="bannerImg"
+                        src="../assets/banner.png"
+                        alt="Promotional banner"
+                    />
                 </div>
             </div>
 
