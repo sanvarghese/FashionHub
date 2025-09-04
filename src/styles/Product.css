@@ -225,7 +225,7 @@
     font-weight: 600;
     border: 1px solid #d1d5db;
     background-color: white;
-    color: #374151;
+    color: #667085;
     border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.3s ease;
@@ -234,9 +234,9 @@
 
 .pagination button.active,
 .pagination button:hover {
-    background-color: #2563eb;
-    border-color: #2563eb;
-    color: white;
+    background: linear-gradient(135deg, #F4E8F3, #F3EFF6, #EEE0F9);
+    border-color: #d1d5db;
+    color: #374151;
 }
 
 .loading,
