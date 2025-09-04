@@ -1,8 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap');
+
 /* Layout.css */
 .layout {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    font-family: 'Rubik', sans-serif;
 }
 
 .main-content {
@@ -24,6 +27,7 @@
 .header .logo {
     font-weight: bold;
     font-size: 1.5rem;
+    z-index: 101;
 }
 
 .header .logo a {
@@ -31,6 +35,12 @@
     text-decoration: none;
 }
 
+.header .logo img {
+    max-width: 120px;
+    height: auto;
+}
+
+/* Navigation */
 .header nav ul {
     list-style: none;
     display: flex;
@@ -44,18 +54,21 @@
     color: #555;
     font-weight: 600;
     transition: color 0.3s ease;
+    font-size: 16px;
 }
 
 .header nav ul li a:hover {
     color: #2563eb;
 }
 
+/* User Profile */
 .user-profile {
     display: flex;
     align-items: center;
     gap: 8px;
     font-size: 0.9rem;
     color: #555;
+    z-index: 101;
 }
 
 .user-profile a {
@@ -67,27 +80,52 @@
 }
 
 .user-profile img {
-    width: 100%;
-    max-width: 120px;
-    /* height: 32px;
-    border-radius: 50%; */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
     object-fit: cover;
 }
-.user-profile .user-text{
+
+.user-profile .user-text {
     display: flex;
     flex-direction: column;
 }
-.user-profile .user-name{
+
+.user-profile .user-name {
     font-size: 16px;
-    font-weight: semi-bold;
+    font-weight: 600;
     color: #1D364D;
 }
+
 .user-profile .message {
     font-size: 12px;
-    font-weight:medium;
+    font-weight: 500;
     color: #C0C3C6;
 }
 
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 101;
+}
+
+.menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Footer */
 .footer-box {
     display: flex;
     justify-content: center;
@@ -96,29 +134,104 @@
     background-color: #f1f1f1;
     font-size: 14px;
 }
+
 .footer-box h2 {
     font-weight: 600;
-    color: #555;}
+    color: #555;
+}
+
 /* Responsive styles */
-@media (max-width: 768px) {
+@media (max-width: 992px) {
     .header {
         padding: 15px 20px;
-        flex-wrap: wrap;
-        font-size: 60px;
     }
 
+    .user-profile .user-text {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        position: relative;
+        padding: 15px 20px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Animate hamburger to X when menu is open */
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+
+    /* Navigation */
     .header nav {
-        order: 3;
+        position: fixed;
+        top: 0;
+        left: 0;
         width: 100%;
-        margin-top: 15px;
+        height: 100vh;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 100;
+    }
+
+    .header nav.nav-open {
+        transform: translateX(0);
     }
 
     .header nav ul {
-        justify-content: center;
-        gap: 15px;
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
     }
 
-    .user-profile span {
-        display: none;
+    .header nav ul li a {
+        font-size: 18px;
+        padding: 10px 20px;
+        display: block;
+    }
+
+    .user-profile img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .header .logo img {
+        max-width: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 12px 15px;
+    }
+
+    .user-profile {
+        gap: 5px;
+    }
+
+    .user-profile img {
+        width: 100%;
+        height: 32px;
+    }
+
+    .header .logo img {
+        max-width: 90px;
     }
 }
